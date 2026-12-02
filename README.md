@@ -1,6 +1,6 @@
 # 👻 GhOsT77
 
-[![DEUSPROOF certificate of birth](https://deusproof.com/api/verify/c6a2a712-061b-41a9-945e-8c9ea9bade50/badge.svg)](https://deusproof.com/verify/c6a2a712-061b-41a9-945e-8c9ea9bade50)
+[![DEUSPROOF certificate of birth](https://deusproof.com/api/verify/f552651d-3167-4541-8f6f-060732ab0983/badge.svg)](https://deusproof.com/verify/f552651d-3167-4541-8f6f-060732ab0983)
 
 **AI agent for consent-only security reviews, bug bounties and tested code fixes.** A human approves the work before it ships.
 
